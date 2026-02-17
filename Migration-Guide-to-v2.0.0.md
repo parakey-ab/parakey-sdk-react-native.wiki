@@ -44,7 +44,7 @@ class MainApplication : Application(), ReactApplication {
     // ...
     override fun onCreate() {
         super.onCreate()
-        Parakey.initialize(this)
++       Parakey.initialize(this)
         loadReactNative(this)
     }
 }
