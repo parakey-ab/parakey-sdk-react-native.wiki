@@ -8,7 +8,7 @@ Minimum React Native version: `0.78.3` -> `0.80.3`
 #### Updated API
 
 The `Parakey.initialize()` method has been removed from the api. 
-Both native platforms are now initialized through the native code.
+Both native platforms are now initialized through native code.
 
 ## iOS
 Simply update your `podfile` so the pod matches correct native version.
