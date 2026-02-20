@@ -3,7 +3,7 @@ Minimum React Native version: `0.78.3` -> `0.80.3`
 
 #### Update `package.json`
 
-`"parakey-sdk-react-native": "github:parakey-ab/parakey-sdk-react-native#2.0.0",`
+`"parakey-sdk-react-native": "github:parakey-ab/parakey-sdk-react-native#2.0.1",`
 
 #### Updated API
 
@@ -30,7 +30,7 @@ In `android/app/build.gradle` add parakey as dependency, this makes it possible 
 
 ```gradle
 dependencies {
-    implementation("co.parakey:sdk:1.17.2")
+    implementation("co.parakey:sdk:1.17.3")
     implementation("com.facebook.react:react-android")
     // ...
 }
