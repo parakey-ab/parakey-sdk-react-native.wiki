@@ -1,4 +1,4 @@
-# Adding support for localizations 
+# Adding support for localization
 
 These steps are only required if your application doesn't already use the native iOS workflow for handling multiple languages.
 
